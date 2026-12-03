@@ -1,6 +1,6 @@
 # sledpaws-site
 
-Public website for **Sledpaws** (the game; its App Store and Google Play name is **"Sledpaws: Snow Slide"**): home page, Privacy Policy, Terms of Use and Support, in English and Turkish. Plain static HTML plus one CSS file. No build step, no JavaScript, no cookies, no trackers, no external requests; each page sets a strict Content-Security-Policy. Same setup as `beydadonmezz/fishburg-site`.
+Public website for **Sledpaws** (the game; its App Store and Google Play name is **"Sledpaws: Slide &amp; Race"**): home page, Privacy Policy, Terms of Use and Support, in English and Turkish. Plain static HTML plus one CSS file. No build step, no JavaScript, no cookies, no trackers, no external requests; each page sets a strict Content-Security-Policy. Same setup as `beydadonmezz/fishburg-site`.
 
 Live URL: `https://beydadonmezz.github.io/sledpaws-site/`
 
